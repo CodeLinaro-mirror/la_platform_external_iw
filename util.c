@@ -1769,7 +1769,7 @@ void print_eht_info(struct nlattr *nl_iftype, int band)
 {
 	struct nlattr *tb[NL80211_BAND_IFTYPE_ATTR_MAX + 1];
 	__u8 mac_cap[2] = { 0 };
-	__u32 phy_cap[2] = { 0 };
+	__u32 phy_cap[3] = { 0 };
 	__u8 mcs_set[13] = { 0 };
 	__u8 ppet[31] = { 0 };
 	__u16 he_phy_cap[6] = { 0 };
